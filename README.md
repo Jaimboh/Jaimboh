@@ -29,12 +29,49 @@ This PostgreSQL walkthrough combines keyword and vector search, then reranks the
 
 ## Tools I reach for
 
+### Languages, data & visualization
+
 ![Python](https://img.shields.io/badge/Python-191716?style=flat-square&logo=python&logoColor=F7C786)
-![FastAPI](https://img.shields.io/badge/FastAPI-191716?style=flat-square&logo=fastapi&logoColor=F7C786)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-191716?style=flat-square&logo=postgresql&logoColor=F7C786)
+![Pandas](https://img.shields.io/badge/Pandas-191716?style=flat-square&logo=pandas&logoColor=F7C786)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-191716?style=flat-square&logo=matplotlib&logoColor=F7C786)
+![Jupyter](https://img.shields.io/badge/Jupyter-191716?style=flat-square&logo=jupyter&logoColor=F7C786)
+
+### Machine learning & NLP
+
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-191716?style=flat-square&logo=scikit-learn&logoColor=F0724D)
 ![PyTorch](https://img.shields.io/badge/PyTorch-191716?style=flat-square&logo=pytorch&logoColor=F0724D)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-191716?style=flat-square&logo=tensorflow&logoColor=F0724D)
+![BERTopic](https://img.shields.io/badge/BERTopic-191716?style=flat-square)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-191716?style=flat-square&logo=huggingface&logoColor=F0724D)
+![LangChain](https://img.shields.io/badge/LangChain-191716?style=flat-square&logo=langchain&logoColor=F0724D)
+![Ollama](https://img.shields.io/badge/Ollama-191716?style=flat-square)
 ![MLflow](https://img.shields.io/badge/MLflow-191716?style=flat-square&logo=mlflow&logoColor=F0724D)
+
+### APIs, apps & automation
+
+![FastAPI](https://img.shields.io/badge/FastAPI-191716?style=flat-square&logo=fastapi&logoColor=F7C786)
+![Flask](https://img.shields.io/badge/Flask-191716?style=flat-square&logo=flask&logoColor=F7C786)
+![Streamlit](https://img.shields.io/badge/Streamlit-191716?style=flat-square&logo=streamlit&logoColor=F7C786)
+![Postman](https://img.shields.io/badge/Postman-191716?style=flat-square&logo=postman&logoColor=F7C786)
+![Zapier](https://img.shields.io/badge/Zapier-191716?style=flat-square&logo=zapier&logoColor=F7C786)
+
+### Cloud, containers & storage
+
+![AWS](https://img.shields.io/badge/AWS-191716?style=flat-square&logo=amazon-aws&logoColor=F0724D)
+![Azure](https://img.shields.io/badge/Azure-191716?style=flat-square&logo=microsoft-azure&logoColor=F0724D)
+![GCP](https://img.shields.io/badge/GCP-191716?style=flat-square&logo=google-cloud&logoColor=F0724D)
 ![Docker](https://img.shields.io/badge/Docker-191716?style=flat-square&logo=docker&logoColor=F0724D)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-191716?style=flat-square&logo=kubernetes&logoColor=F0724D)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-191716?style=flat-square&logo=postgresql&logoColor=F0724D)
+![MongoDB](https://img.shields.io/badge/MongoDB-191716?style=flat-square&logo=mongodb&logoColor=F0724D)
+![Pinecone](https://img.shields.io/badge/Pinecone-191716?style=flat-square&logo=pinecone&logoColor=F0724D)
+
+### Development environment
+
+![Git](https://img.shields.io/badge/Git-191716?style=flat-square&logo=git&logoColor=F7C786)
+![GitHub](https://img.shields.io/badge/GitHub-191716?style=flat-square&logo=github&logoColor=F7C786)
+![VS Code](https://img.shields.io/badge/VS%20Code-191716?style=flat-square&logo=visualstudiocode&logoColor=F7C786)
+![Conda](https://img.shields.io/badge/Conda-191716?style=flat-square&logo=anaconda&logoColor=F7C786)
 
 ## GitHub activity
 
