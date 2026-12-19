@@ -6,8 +6,8 @@
 <p align="center"><strong>AI engineer &amp; data scientist</strong> · Kenya 🇰🇪</p>
 
 <p align="center">
-  I build AI tools for people who want to know where an answer came from.<br />
-  Sometimes that means finding the right passage in a document. Sometimes it means tracing a house-price estimate back to the model that made it.
+  I build search tools that find the right passage in a document and AI applications people can steer with feedback.<br />
+  My public projects explore both, from searching a knowledge base to revising a workout plan.
 </p>
 
 <p align="center">
@@ -21,8 +21,8 @@
 **How does an AI agent decide when to use a tool?**  
 My AI Cookbook starts with a single model call. The examples add tools, validation, and recovery one script at a time, so you can follow what changes at each step. [Open the AI Cookbook](https://github.com/Jaimboh/ai-cookbook)
 
-**Which model should serve a house-price prediction?**  
-I trained four random forests on property sales in Sindian, Taiwan. Airflow runs the experiment, MLflow records the results, and FastAPI serves the model with the lowest validation error. Each estimate comes with the run ID that produced it. [Try the prediction pipeline](https://github.com/Jaimboh/house_price_pipeline)
+**Can a workout plan adapt when someone gives feedback?**  
+I built a Streamlit fitness coach that takes a training goal and time frame, generates a routine, and lets the user request changes. The LangGraph workflow shows how the initial plan and feedback feed into the revision. [Explore the AI Fitness Coach](https://github.com/Jaimboh/AI-Fitness-Coach-Tailoring-Workout-Plans-with-Large-Language-Models)
 
 **How do you find a passage when the reader uses different words?**  
 This PostgreSQL walkthrough combines keyword and vector search, then reranks the matches. You can run a query and see which passages rise to the top. [Explore hybrid search](https://github.com/Jaimboh/Building-advanced-hybrid-RAG-application)
